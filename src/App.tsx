@@ -24,7 +24,7 @@ export default function App() {
             src="./fv-sp.webp"
             width={1122}
             height={1402}
-            alt="資産形成アカデミー 未来つみたてシミュレーター。年齢・毎月の積立額・運用期間から、将来の資産の増え方をチェック。かんたん3分。"
+            alt="マネシア資産アカデミー 未来つみたてシミュレーター。年齢・毎月の積立額・運用期間から、将来の資産の増え方をチェック。かんたん3分。"
             fetchPriority="high"
             decoding="async"
           />
