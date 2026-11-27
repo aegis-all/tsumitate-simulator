@@ -8,6 +8,8 @@ import { Warnings } from './components/Warnings';
 import { YearlyTable } from './components/YearlyTable';
 import { Disclaimer } from './components/Disclaimer';
 import { ChartsSection } from './components/charts/ChartsSection';
+import fvPc from './assets/fv-pc.webp';
+import fvSp from './assets/fv-sp.webp';
 
 export default function App() {
   const { inputs, update, setRate, reset } = useSimulatorInputs();
@@ -19,9 +21,9 @@ export default function App() {
       <header className="app-header">
         <h1 className="visually-hidden">資産形成アカデミー つみたてシミュレーター</h1>
         <picture className="fv">
-          <source media="(min-width: 768px)" srcSet="./fv-pc.webp" width={1672} height={941} />
+          <source media="(min-width: 768px)" srcSet={fvPc} width={1672} height={941} />
           <img
-            src="./fv-sp.webp"
+            src={fvSp}
             width={1122}
             height={1402}
             alt="マネシア資産アカデミー 未来つみたてシミュレーター。年齢・毎月の積立額・運用期間から、将来の資産の増え方をチェック。かんたん3分。"
