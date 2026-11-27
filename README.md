@@ -1,4 +1,4 @@
-# 資産形成アカデミー つみたてシミュレーター
+# マネシア資産アカデミー つみたてシミュレーター
 
 公開URL: https://simulator.financial-design-inc.com/ (GitHub Pages + カスタムドメイン。aegis-all.github.io/tsumitate-simulator/ は自動転送)
 

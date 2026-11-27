@@ -19,7 +19,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1 className="visually-hidden">資産形成アカデミー つみたてシミュレーター</h1>
+        <h1 className="visually-hidden">マネシア資産アカデミー つみたてシミュレーター</h1>
         <picture className="fv">
           <source media="(min-width: 768px)" srcSet={fvPc} width={1672} height={941} />
           <img
